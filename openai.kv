@@ -1,0 +1,17 @@
+<OpenAiLayout>:
+    rows: 3
+    cols: 1
+    TextOutput:
+        id: output
+        font_name: "msjh.ttc"
+        text: ''
+    TextInput:
+        id: input
+        font_name: "msjh.ttc"
+        height: 40
+        size_hint_y: None
+    Button:
+        text: 'Send'
+        on_release: app.root.send()
+        height: 40
+        size_hint_y: None
